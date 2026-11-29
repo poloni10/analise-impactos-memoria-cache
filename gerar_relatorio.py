@@ -452,7 +452,9 @@ paragrafo(
     "Neste experimento foram simuladas caches de 8 KB e 16 KB, com blocos de 64 e 128 bytes, "
     "associatividades de 2 e 4 blocos e substituição LRU, com as políticas write-through e "
     f"write-back. Os Quadros {t_wt} e {t_wb} apresentam as leituras e escritas na MP de cada "
-    "configuração; a última linha contém a média de cada coluna.")
+    "configuração; a última linha contém a média de cada coluna. Os parâmetros fixos e os "
+    "resultados completos, com taxa de acerto e tempo médio de acesso, estão no Anexo A "
+    "(Tabelas {T5a} e {T5b}).")
 
 
 def linhas_banda(serie):
@@ -619,12 +621,12 @@ TAB_ANEXO["T4b"] = tabela("Resultados da simulação – impacto da política de
                           ["Número de blocos", "Tamanho da cache", "Política"] + CAB_RES,
                           linhas4, 8.5)
 
-tab_fixos("largura de banda da memória", [["Algoritmo de substituição", "LRU"]])
+TAB_ANEXO["T5a"] = tab_fixos("largura de banda da memória", [["Algoritmo de substituição", "LRU"]])
 linhas5 = []
 for pol_rot, serie in (("write-through", WT), ("write-back", WB)):
     for r in serie:
         linhas5.append([pol_rot, tam(r["tam_cache"]), r["tam_linha"], r["assoc"]] + res_cols(r))
-tabela("Resultados da simulação – largura de banda da memória",
+TAB_ANEXO["T5b"] = tabela("Resultados da simulação – largura de banda da memória",
        ["Política", "Cache", "Bloco (B)", "Assoc."] + CAB_RES, linhas5, 8.5)
 
 for p in doc.paragraphs:
