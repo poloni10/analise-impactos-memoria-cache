@@ -1,0 +1,1580 @@
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_100.txt 0 64 4096 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_100.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                64 bytes
+Numero de linhas:                4096
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             2048
+Tamanho da cache:                262144 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        85
+Escritas:                        15
+Total:                           100
+
+===== Memoria principal =====
+Leituras na MP:                  46
+Escritas na MP:                  15
+Total de acessos a MP:           61
+
+===== Taxa de acerto =====
+Leitura:                         49.4118% (42 de 85)
+Escrita:                         80.0000% (12 de 15)
+Global:                          54.0000% (54 de 100)
+
+===== Desempenho =====
+Tempo medio de acesso:           31.6000 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 8 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                8
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             2
+Tamanho da cache:                1024 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  32354
+Escritas na MP:                  6734
+Total de acessos a MP:           39088
+
+===== Taxa de acerto =====
+Leitura:                         34.3363% (15268 de 44466)
+Escrita:                         53.1334% (3578 de 6734)
+Global:                          36.8086% (18846 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           41.9148 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 16 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                16
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             4
+Tamanho da cache:                2048 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  26350
+Escritas na MP:                  6734
+Total de acessos a MP:           33084
+
+===== Taxa de acerto =====
+Leitura:                         45.4505% (20210 de 44466)
+Escrita:                         68.9041% (4640 de 6734)
+Global:                          48.5352% (24850 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           34.8789 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 32 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                32
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             8
+Tamanho da cache:                4096 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  22328
+Escritas na MP:                  6734
+Total de acessos a MP:           29062
+
+===== Taxa de acerto =====
+Leitura:                         53.0855% (23605 de 44466)
+Escrita:                         78.2150% (5267 de 6734)
+Global:                          56.3906% (28872 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           30.1656 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 64 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                64
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             16
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  19583
+Escritas na MP:                  6734
+Total de acessos a MP:           26317
+
+===== Taxa de acerto =====
+Leitura:                         58.6021% (26058 de 44466)
+Escrita:                         82.5512% (5559 de 6734)
+Global:                          61.7520% (31617 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           26.9488 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 128 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                128
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             32
+Tamanho da cache:                16384 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  16244
+Escritas na MP:                  6734
+Total de acessos a MP:           22978
+
+===== Taxa de acerto =====
+Leitura:                         65.4635% (29109 de 44466)
+Escrita:                         86.8280% (5847 de 6734)
+Global:                          68.2734% (34956 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           23.0359 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 256 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                256
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             64
+Tamanho da cache:                32768 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  12289
+Escritas na MP:                  6734
+Total de acessos a MP:           19023
+
+===== Taxa de acerto =====
+Leitura:                         73.8564% (32841 de 44466)
+Escrita:                         90.1396% (6070 de 6734)
+Global:                          75.9980% (38911 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           18.4012 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 512 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                512
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             128
+Tamanho da cache:                65536 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  6111
+Escritas na MP:                  6734
+Total de acessos a MP:           12845
+
+===== Taxa de acerto =====
+Leitura:                         87.1767% (38764 de 44466)
+Escrita:                         93.9263% (6325 de 6734)
+Global:                          88.0645% (45089 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           11.1613 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 1024 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                1024
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             256
+Tamanho da cache:                131072 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  2274
+Escritas na MP:                  6734
+Total de acessos a MP:           9008
+
+===== Taxa de acerto =====
+Leitura:                         95.3245% (42387 de 44466)
+Escrita:                         97.1042% (6539 de 6734)
+Global:                          95.5586% (48926 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           6.6648 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 2048 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                2048
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             512
+Tamanho da cache:                262144 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  1459
+Escritas na MP:                  6734
+Total de acessos a MP:           8193
+
+===== Taxa de acerto =====
+Leitura:                         96.9797% (43123 de 44466)
+Escrita:                         98.2774% (6618 de 6734)
+Global:                          97.1504% (49741 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           5.7098 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 4096 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                4096
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             1024
+Tamanho da cache:                524288 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  1451
+Escritas na MP:                  6734
+Total de acessos a MP:           8185
+
+===== Taxa de acerto =====
+Leitura:                         96.9977% (43131 de 44466)
+Escrita:                         98.2774% (6618 de 6734)
+Global:                          97.1660% (49749 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           5.7004 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 8192 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                8192
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             2048
+Tamanho da cache:                1048576 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  1451
+Escritas na MP:                  6734
+Total de acessos a MP:           8185
+
+===== Taxa de acerto =====
+Leitura:                         96.9977% (43131 de 44466)
+Escrita:                         98.2774% (6618 de 6734)
+Global:                          97.1660% (49749 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           5.7004 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 16384 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                16384
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             4096
+Tamanho da cache:                2097152 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  1451
+Escritas na MP:                  6734
+Total de acessos a MP:           8185
+
+===== Taxa de acerto =====
+Leitura:                         96.9977% (43131 de 44466)
+Escrita:                         98.2774% (6618 de 6734)
+Global:                          97.1660% (49749 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           5.7004 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 8 1024 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                8 bytes
+Numero de linhas:                1024
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             512
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  25616
+Escritas na MP:                  6734
+Total de acessos a MP:           32350
+
+===== Taxa de acerto =====
+Leitura:                         47.3598% (21059 de 44466)
+Escrita:                         67.1963% (4525 de 6734)
+Global:                          49.9688% (25584 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           34.0187 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 16 512 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                16 bytes
+Numero de linhas:                512
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             256
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  20670
+Escritas na MP:                  6734
+Total de acessos a MP:           27404
+
+===== Taxa de acerto =====
+Leitura:                         56.9446% (25321 de 44466)
+Escrita:                         77.3537% (5209 de 6734)
+Global:                          59.6289% (30530 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           28.2227 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 32 256 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                32 bytes
+Numero de linhas:                256
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             128
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  18650
+Escritas na MP:                  6734
+Total de acessos a MP:           25384
+
+===== Taxa de acerto =====
+Leitura:                         60.7880% (27030 de 44466)
+Escrita:                         81.9721% (5520 de 6734)
+Global:                          63.5742% (32550 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           25.8555 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 64 128 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                64 bytes
+Numero de linhas:                128
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             64
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  18851
+Escritas na MP:                  6734
+Total de acessos a MP:           25585
+
+===== Taxa de acerto =====
+Leitura:                         60.2888% (26808 de 44466)
+Escrita:                         82.2839% (5541 de 6734)
+Global:                          63.1816% (32349 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           26.0910 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 64 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                64
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             32
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  20348
+Escritas na MP:                  6734
+Total de acessos a MP:           27082
+
+===== Taxa de acerto =====
+Leitura:                         57.1290% (25403 de 44466)
+Escrita:                         80.9177% (5449 de 6734)
+Global:                          60.2578% (30852 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           27.8453 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 256 32 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                256 bytes
+Numero de linhas:                32
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             16
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  22776
+Escritas na MP:                  6734
+Total de acessos a MP:           29510
+
+===== Taxa de acerto =====
+Leitura:                         52.3434% (23275 de 44466)
+Escrita:                         76.4627% (5149 de 6734)
+Global:                          55.5156% (28424 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           30.6906 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 512 16 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                512 bytes
+Numero de linhas:                16
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             8
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  25155
+Escritas na MP:                  6734
+Total de acessos a MP:           31889
+
+===== Taxa de acerto =====
+Leitura:                         48.0007% (21344 de 44466)
+Escrita:                         69.8099% (4701 de 6734)
+Global:                          50.8691% (26045 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           33.4785 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 1024 8 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                1024 bytes
+Numero de linhas:                8
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             4
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  29696
+Escritas na MP:                  6734
+Total de acessos a MP:           36430
+
+===== Taxa de acerto =====
+Leitura:                         39.5696% (17595 de 44466)
+Escrita:                         58.0487% (3909 de 6734)
+Global:                          42.0000% (21504 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           38.8000 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 2048 4 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                2048 bytes
+Numero de linhas:                4
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             2
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  36686
+Escritas na MP:                  6734
+Total de acessos a MP:           43420
+
+===== Taxa de acerto =====
+Leitura:                         26.6563% (11853 de 44466)
+Escrita:                         39.5159% (2661 de 6734)
+Global:                          28.3477% (14514 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           46.9914 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 4096 2 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                4096 bytes
+Numero de linhas:                2
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             1
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  42310
+Escritas na MP:                  6734
+Total de acessos a MP:           49044
+
+===== Taxa de acerto =====
+Leitura:                         16.2191% (7212 de 44466)
+Escrita:                         24.9183% (1678 de 6734)
+Global:                          17.3633% (8890 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           53.5820 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 1 128 64 1 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             1 (write-back)
+Tamanho da linha:                128 bytes
+Numero de linhas:                64
+Associatividade:                 1 linhas por conjunto
+Numero de conjuntos:             64
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  22738
+Escritas na MP:                  2772
+Total de acessos a MP:           25510
+
+===== Taxa de acerto =====
+Leitura:                         52.6110% (23394 de 44466)
+Escrita:                         75.2599% (5068 de 6734)
+Global:                          55.5898% (28462 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           30.6461 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 1 128 64 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             1 (write-back)
+Tamanho da linha:                128 bytes
+Numero de linhas:                64
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             32
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  20348
+Escritas na MP:                  2087
+Total de acessos a MP:           22435
+
+===== Taxa de acerto =====
+Leitura:                         57.1290% (25403 de 44466)
+Escrita:                         80.9177% (5449 de 6734)
+Global:                          60.2578% (30852 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           27.8453 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 1 128 64 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             1 (write-back)
+Tamanho da linha:                128 bytes
+Numero de linhas:                64
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             16
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  19583
+Escritas na MP:                  1844
+Total de acessos a MP:           21427
+
+===== Taxa de acerto =====
+Leitura:                         58.6021% (26058 de 44466)
+Escrita:                         82.5512% (5559 de 6734)
+Global:                          61.7520% (31617 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           26.9488 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 1 128 64 8 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             1 (write-back)
+Tamanho da linha:                128 bytes
+Numero de linhas:                64
+Associatividade:                 8 linhas por conjunto
+Numero de conjuntos:             8
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  19335
+Escritas na MP:                  1756
+Total de acessos a MP:           21091
+
+===== Taxa de acerto =====
+Leitura:                         59.0991% (26279 de 44466)
+Escrita:                         82.9522% (5586 de 6734)
+Global:                          62.2363% (31865 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           26.6582 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 1 128 64 16 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             1 (write-back)
+Tamanho da linha:                128 bytes
+Numero de linhas:                64
+Associatividade:                 16 linhas por conjunto
+Numero de conjuntos:             4
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  19375
+Escritas na MP:                  1754
+Total de acessos a MP:           21129
+
+===== Taxa de acerto =====
+Leitura:                         59.0226% (26245 de 44466)
+Escrita:                         82.8631% (5580 de 6734)
+Global:                          62.1582% (31825 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           26.7051 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 1 128 64 32 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             1 (write-back)
+Tamanho da linha:                128 bytes
+Numero de linhas:                64
+Associatividade:                 32 linhas por conjunto
+Numero de conjuntos:             2
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  19380
+Escritas na MP:                  1747
+Total de acessos a MP:           21127
+
+===== Taxa de acerto =====
+Leitura:                         58.9866% (26229 de 44466)
+Escrita:                         83.0264% (5591 de 6734)
+Global:                          62.1484% (31820 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           26.7109 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 1 128 64 64 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             1 (write-back)
+Tamanho da linha:                128 bytes
+Numero de linhas:                64
+Associatividade:                 64 linhas por conjunto
+Numero de conjuntos:             1
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  19436
+Escritas na MP:                  1747
+Total de acessos a MP:           21183
+
+===== Taxa de acerto =====
+Leitura:                         58.8809% (26182 de 44466)
+Escrita:                         82.8928% (5582 de 6734)
+Global:                          62.0391% (31764 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           26.7766 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 16 4 4 ALEATORIA 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                16
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             4
+Tamanho da cache:                2048 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        ALEATORIA
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  29398
+Escritas na MP:                  6734
+Total de acessos a MP:           36132
+
+===== Taxa de acerto =====
+Leitura:                         39.8912% (17738 de 44466)
+Escrita:                         60.3505% (4064 de 6734)
+Global:                          42.5820% (21802 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           38.4508 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 32 4 4 ALEATORIA 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                32
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             8
+Tamanho da cache:                4096 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        ALEATORIA
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  25036
+Escritas na MP:                  6734
+Total de acessos a MP:           31770
+
+===== Taxa de acerto =====
+Leitura:                         48.0997% (21388 de 44466)
+Escrita:                         70.9237% (4776 de 6734)
+Global:                          51.1016% (26164 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           33.3391 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 64 4 4 ALEATORIA 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                64
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             16
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        ALEATORIA
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  21334
+Escritas na MP:                  6734
+Total de acessos a MP:           28068
+
+===== Taxa de acerto =====
+Leitura:                         55.3299% (24603 de 44466)
+Escrita:                         78.1556% (5263 de 6734)
+Global:                          58.3320% (29866 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           29.0008 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 128 4 4 ALEATORIA 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                128
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             32
+Tamanho da cache:                16384 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        ALEATORIA
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  17566
+Escritas na MP:                  6734
+Total de acessos a MP:           24300
+
+===== Taxa de acerto =====
+Leitura:                         62.9582% (27995 de 44466)
+Escrita:                         83.7392% (5639 de 6734)
+Global:                          65.6914% (33634 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           24.5852 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 256 4 4 ALEATORIA 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                256
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             64
+Tamanho da cache:                32768 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        ALEATORIA
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  13351
+Escritas na MP:                  6734
+Total de acessos a MP:           20085
+
+===== Taxa de acerto =====
+Leitura:                         71.7582% (31908 de 44466)
+Escrita:                         88.2239% (5941 de 6734)
+Global:                          73.9238% (37849 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           19.6457 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 512 4 4 ALEATORIA 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                512
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             128
+Tamanho da cache:                65536 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        ALEATORIA
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  7384
+Escritas na MP:                  6734
+Total de acessos a MP:           14118
+
+===== Taxa de acerto =====
+Leitura:                         84.4825% (37566 de 44466)
+Escrita:                         92.8126% (6250 de 6734)
+Global:                          85.5781% (43816 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           12.6531 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 1024 4 4 ALEATORIA 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                1024
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             256
+Tamanho da cache:                131072 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        ALEATORIA
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  2764
+Escritas na MP:                  6734
+Total de acessos a MP:           9498
+
+===== Taxa de acerto =====
+Leitura:                         94.2428% (41906 de 44466)
+Escrita:                         96.9706% (6530 de 6734)
+Global:                          94.6016% (48436 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           7.2391 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 2048 4 4 ALEATORIA 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                2048
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             512
+Tamanho da cache:                262144 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        ALEATORIA
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  1459
+Escritas na MP:                  6734
+Total de acessos a MP:           8193
+
+===== Taxa de acerto =====
+Leitura:                         96.9820% (43124 de 44466)
+Escrita:                         98.2625% (6617 de 6734)
+Global:                          97.1504% (49741 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           5.7098 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 4096 4 4 ALEATORIA 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                4096
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             1024
+Tamanho da cache:                524288 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        ALEATORIA
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  1451
+Escritas na MP:                  6734
+Total de acessos a MP:           8185
+
+===== Taxa de acerto =====
+Leitura:                         96.9977% (43131 de 44466)
+Escrita:                         98.2774% (6618 de 6734)
+Global:                          97.1660% (49749 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           5.7004 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 8192 4 4 ALEATORIA 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                8192
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             2048
+Tamanho da cache:                1048576 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        ALEATORIA
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  1451
+Escritas na MP:                  6734
+Total de acessos a MP:           8185
+
+===== Taxa de acerto =====
+Leitura:                         96.9977% (43131 de 44466)
+Escrita:                         98.2774% (6618 de 6734)
+Global:                          97.1660% (49749 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           5.7004 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 16384 4 4 ALEATORIA 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                16384
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             4096
+Tamanho da cache:                2097152 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        ALEATORIA
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  1451
+Escritas na MP:                  6734
+Total de acessos a MP:           8185
+
+===== Taxa de acerto =====
+Leitura:                         96.9977% (43131 de 44466)
+Escrita:                         98.2774% (6618 de 6734)
+Global:                          97.1660% (49749 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           5.7004 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 1 64 128 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             1 (write-back)
+Tamanho da linha:                64 bytes
+Numero de linhas:                128
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             64
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  18851
+Escritas na MP:                  2142
+Total de acessos a MP:           20993
+
+===== Taxa de acerto =====
+Leitura:                         60.2888% (26808 de 44466)
+Escrita:                         82.2839% (5541 de 6734)
+Global:                          63.1816% (32349 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           26.0910 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 64 128 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                64 bytes
+Numero de linhas:                128
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             32
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  18351
+Escritas na MP:                  6734
+Total de acessos a MP:           25085
+
+===== Taxa de acerto =====
+Leitura:                         61.2670% (27243 de 44466)
+Escrita:                         83.2492% (5606 de 6734)
+Global:                          64.1582% (32849 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           25.5051 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 1 64 128 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             1 (write-back)
+Tamanho da linha:                64 bytes
+Numero de linhas:                128
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             32
+Tamanho da cache:                8192 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  18351
+Escritas na MP:                  1994
+Total de acessos a MP:           20345
+
+===== Taxa de acerto =====
+Leitura:                         61.2670% (27243 de 44466)
+Escrita:                         83.2492% (5606 de 6734)
+Global:                          64.1582% (32849 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           25.5051 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 64 256 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                64 bytes
+Numero de linhas:                256
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             128
+Tamanho da cache:                16384 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  15891
+Escritas na MP:                  6734
+Total de acessos a MP:           22625
+
+===== Taxa de acerto =====
+Leitura:                         66.3811% (29517 de 44466)
+Escrita:                         86.0113% (5792 de 6734)
+Global:                          68.9629% (35309 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           22.6223 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 1 64 256 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             1 (write-back)
+Tamanho da linha:                64 bytes
+Numero de linhas:                256
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             128
+Tamanho da cache:                16384 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  15891
+Escritas na MP:                  1833
+Total de acessos a MP:           17724
+
+===== Taxa de acerto =====
+Leitura:                         66.3811% (29517 de 44466)
+Escrita:                         86.0113% (5792 de 6734)
+Global:                          68.9629% (35309 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           22.6223 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 64 256 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                64 bytes
+Numero de linhas:                256
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             64
+Tamanho da cache:                16384 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  15148
+Escritas na MP:                  6734
+Total de acessos a MP:           21882
+
+===== Taxa de acerto =====
+Leitura:                         67.8518% (30171 de 44466)
+Escrita:                         87.3329% (5881 de 6734)
+Global:                          70.4141% (36052 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           21.7516 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 1 64 256 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             1 (write-back)
+Tamanho da linha:                64 bytes
+Numero de linhas:                256
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             64
+Tamanho da cache:                16384 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  15148
+Escritas na MP:                  1649
+Total de acessos a MP:           16797
+
+===== Taxa de acerto =====
+Leitura:                         67.8518% (30171 de 44466)
+Escrita:                         87.3329% (5881 de 6734)
+Global:                          70.4141% (36052 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           21.7516 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 0 128 128 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             0 (write-through)
+Tamanho da linha:                128 bytes
+Numero de linhas:                128
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             64
+Tamanho da cache:                16384 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  17228
+Escritas na MP:                  6734
+Total de acessos a MP:           23962
+
+===== Taxa de acerto =====
+Leitura:                         63.5407% (28254 de 44466)
+Escrita:                         84.9124% (5718 de 6734)
+Global:                          66.3516% (33972 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           24.1891 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 1 128 128 2 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             1 (write-back)
+Tamanho da linha:                128 bytes
+Numero de linhas:                128
+Associatividade:                 2 linhas por conjunto
+Numero de conjuntos:             64
+Tamanho da cache:                16384 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  17228
+Escritas na MP:                  1779
+Total de acessos a MP:           19007
+
+===== Taxa de acerto =====
+Leitura:                         63.5407% (28254 de 44466)
+Escrita:                         84.9124% (5718 de 6734)
+Global:                          66.3516% (33972 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           24.1891 ns
+
+$ simula_cache C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt 1 128 128 4 4 LRU 60
+===== Parametros de entrada =====
+Arquivo de entrada:              C:\Users\guilherme.poloni\Desktop\Trabalho Facul, Arquitetura\traces\trace_sintetico_51200.txt
+Politica de escrita:             1 (write-back)
+Tamanho da linha:                128 bytes
+Numero de linhas:                128
+Associatividade:                 4 linhas por conjunto
+Numero de conjuntos:             32
+Tamanho da cache:                16384 bytes
+Tempo de acerto (hit time):      4 ns
+Politica de substituicao:        LRU
+Tempo de leitura/escrita da MP:  60 ns
+
+===== Enderecos no arquivo =====
+Leituras:                        44466
+Escritas:                        6734
+Total:                           51200
+
+===== Memoria principal =====
+Leituras na MP:                  16244
+Escritas na MP:                  1589
+Total de acessos a MP:           17833
+
+===== Taxa de acerto =====
+Leitura:                         65.4635% (29109 de 44466)
+Escrita:                         86.8280% (5847 de 6734)
+Global:                          68.2734% (34956 de 51200)
+
+===== Desempenho =====
+Tempo medio de acesso:           23.0359 ns
