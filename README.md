@@ -17,7 +17,7 @@ Simulador de memória cache totalmente configurável (política de escrita, tama
 | `simula_cache.c` | Simulador de cache (linguagem C) |
 | `rodar_experimentos.py` | Executa as análises do enunciado e gera `resultados/` e `graficos/` |
 | `gerar_relatorio.py` | Monta o relatório a partir dos resultados |
-| `gerar_trace_sintetico.py` | Gera arquivos de endereços sintéticos (`traces/`) |
+| `gerar_trace_programa.c` | Programa real instrumentado que registra os endereços acessados (`traces/`) |
 | `resultados/` | Resultados em JSON e saída completa do simulador em cada execução |
 | `graficos/` | Gráficos usados no relatório |
 
@@ -35,7 +35,7 @@ simula_cache <arquivo> <pol_escrita> <tam_linha> <num_linhas> <assoc> <hit_time_
 Exemplo (write-through, linha de 128 bytes, 64 linhas, 4 vias, acerto de 4 ns, LRU, memória principal de 60 ns):
 
 ```
-simula_cache traces/trace_sintetico_51200.txt 0 128 64 4 4 LRU 60
+simula_cache traces/trace_programa_51200.txt 0 128 64 4 4 LRU 60
 ```
 
 ## Reproduzir os experimentos
@@ -48,4 +48,11 @@ python gerar_relatorio.py
 
 ## Sobre os endereços
 
-Os experimentos deste repositório usam arquivos de endereços sintéticos (`traces/`), gerados por `gerar_trace_sintetico.py` para reproduzir o comportamento de um programa real. O relatório declara isso na Seção 1.
+Os endereços em `traces/` foram obtidos pela execução instrumentada de um programa real em C (`gerar_trace_programa.c`): histograma, multiplicação de matrizes, quicksort com buscas binárias, árvore binária de busca, lista encadeada e tabela hash. Cada leitura e escrita nos dados do programa é registrada, e os endereços são realocados para 32 bits preservando regiões (dados, heap e pilha), deslocamentos e tamanhos. O relatório descreve isso na Seção 1.
+
+Para regenerar os arquivos:
+
+```
+gcc -O0 -o gerar_trace_programa gerar_trace_programa.c
+gerar_trace_programa traces/trace_programa_51200.txt traces/trace_programa_100.txt
+```

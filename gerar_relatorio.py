@@ -219,9 +219,6 @@ r.font.size = Pt(16)
 paragrafo(AUTORES, WD_ALIGN_PARAGRAPH.CENTER, False, 11)
 paragrafo(AFILIACAO, WD_ALIGN_PARAGRAPH.CENTER, False, 9, italico=True)
 
-if RES.get("sintetico"):
-    pass
-
 melhor_bloco = max(E2, key=lambda r: (r["hit"], -r["tam_linha"]))
 p = doc.add_paragraph()
 p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
@@ -287,13 +284,22 @@ paragrafo(
     f"entrada contém {inteiro(TR['total'])} endereços, sendo {inteiro(TR['leituras'])} "
     f"leituras e {inteiro(TR['escritas'])} escritas. As execuções foram automatizadas por um "
     "script em Python (rodar_experimentos.py), que também gera os gráficos."
-    + (" Os endereços utilizados foram gerados sinteticamente (gerar_trace_sintetico.py) para "
-       "reproduzir o comportamento de um programa real, com varreduras sequenciais de vetores, "
-       "acesso a matriz por linhas e colunas, pilha, objetos do heap com distribuição de "
-       "popularidade de Zipf, percorrimento de lista encadeada e consultas aleatórias a uma "
-       "tabela, com cerca de 13% de escritas; portanto, os valores absolutos refletem esse "
-       "padrão de acesso, e a análise qualitativa vale para qualquer programa com localidade "
-       "espacial e temporal." if RES.get("sintetico") else ""))
+    + (" Os endereços foram obtidos pela execução instrumentada de um programa real em C "
+       "(gerar_trace_programa.c), que registra o endereço de cada leitura e escrita nos seus "
+       "dados. O programa executa, em sequência, um histograma de um texto de 1.024 bytes, a "
+       "multiplicação de duas matrizes 16×16, a ordenação de 256 inteiros por quicksort "
+       "recursivo seguida de buscas binárias, a inserção e a busca de 150 chaves em uma árvore "
+       "binária de busca, o percorrimento de uma lista encadeada de 600 nós alocados em ordem "
+       "embaralhada e a inserção e a busca de chaves aleatórias em uma tabela hash de 8.192 "
+       "posições. Os acessos ocorrem em três regiões – dados globais, heap e pilha – e foram "
+       "realocados para endereços de 32 bits preservando as regiões, os deslocamentos e os "
+       "tamanhos reais. Foram usados os primeiros 51.200 dos 51.439 acessos do programa, dos "
+       "quais "
+       f"{br(100 * TR['escritas'] / TR['total'], 1)}% são escritas. Assim, os valores absolutos "
+       "refletem o padrão de acesso desse programa, e a análise qualitativa vale para programas "
+       "com localidade espacial e temporal."
+       if RES.get("origem") == "programa" else
+       " Os endereços utilizados foram gerados sinteticamente (gerar_trace_sintetico.py)."))
 
 TAB_ANEXO = {}
 

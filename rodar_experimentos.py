@@ -128,7 +128,11 @@ def _estilo(ax, titulo_x, titulo_y="Taxa de acerto (%)"):
     ax.set_axisbelow(True)
     ax.set_xlabel(titulo_x, color=TINTA2, fontsize=9)
     ax.set_ylabel(titulo_y, color=TINTA2, fontsize=9)
-    ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:.0f}".replace(".", ",")))
+    def fmt(v, _):
+        inf, sup = ax.get_ylim()
+        casas = 0 if sup - inf >= 5 else 1 if sup - inf >= 0.5 else 2
+        return f"{v:.{casas}f}".replace(".", ",")
+    ax.yaxis.set_major_formatter(FuncFormatter(fmt))
 
 
 def _rotulo_bytes(v):
@@ -205,8 +209,8 @@ def graficos(exp):
 
 
 def main():
-    trace = Path(sys.argv[1]) if len(sys.argv) > 1 else RAIZ / "traces" / "trace_sintetico_51200.txt"
-    teste = Path(sys.argv[2]) if len(sys.argv) > 2 else RAIZ / "traces" / "trace_sintetico_100.txt"
+    trace = Path(sys.argv[1]) if len(sys.argv) > 1 else RAIZ / "traces" / "trace_programa_51200.txt"
+    teste = Path(sys.argv[2]) if len(sys.argv) > 2 else RAIZ / "traces" / "trace_programa_100.txt"
     if not trace.exists():
         sys.exit(f"Arquivo de enderecos nao encontrado: {trace}")
     compilar()
@@ -217,7 +221,7 @@ def main():
 
     exp = executar(trace)
     exp["trace"] = trace.name
-    exp["sintetico"] = "sintetico" in trace.name.lower()
+    exp["origem"] = "programa" if "programa" in trace.name.lower() else "sintetico"
     exp["hit_time"], exp["tempo_mp"] = HIT_TIME, TEMPO_MP
     exp["resumo_trace"] = {k: exp["tam_cache"][0][k] for k in ("leituras", "escritas", "total")}
     with open(trace) as f:
